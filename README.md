@@ -2,7 +2,7 @@
 
 Public web hub for browsing [JupiterTheWarlock/jthewl-skills](https://github.com/JupiterTheWarlock/jthewl-skills), a Claude Code skills marketplace.
 
-Live site: [skills.jthewl.cc](https://skills.jthewl.cc)
+> **Status: paused (2026-09-21).** The Vercel deployment is paused and this repository is frozen; `skills.jthewl.cc` is no longer served. Skills are still installed from [jthewl-skills](https://github.com/JupiterTheWarlock/jthewl-skills).
 
 Related repositories:
 
@@ -41,5 +41,5 @@ When the sibling checkout is missing (for example in cloud builds), catalog gene
 
 ## Deployment
 
-The live site is deployed by Vercel from the `main` branch of this repository.
+The site used to be deployed by Vercel from the `main` branch of this repository; that deployment is paused.
 Any pushed commit can trigger a fresh deployment, while the build remains self-contained through the catalog fallback described above.
